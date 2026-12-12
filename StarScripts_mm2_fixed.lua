@@ -1,4 +1,4 @@
--- This file was generated https://discord.gg/FkvN8UrXzt
+-- This file was leaked by iminthekinggg https://discord.gg/czsources
 
 local Players
 Players = game:GetService("Players")
